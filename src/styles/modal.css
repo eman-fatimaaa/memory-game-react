@@ -1,0 +1,66 @@
+.final_result {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 50;
+    transition: visibility 0.2s, opacity 0.2s;
+  }
+  
+  .final_result.hidden {
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+  }
+  
+  .final_result.visible {
+    visibility: visible;
+    opacity: 1;
+  }
+  
+  .final_container {
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px 28px;
+    min-width: 280px;
+    max-width: 420px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+  }
+  
+  .final_btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border: 0;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: var(--secondary);
+    color: white;
+    cursor: pointer;
+  }
+  
+  .final_score {
+    display: block;
+    margin-top: 6px;
+    font-weight: 600;
+    color: var(--primary-alt);
+  }
+  
+  .final_icon {
+    display: block;
+    font-size: 3rem;
+    margin: 10px auto 0;
+  }
+  
+  .final_text {
+    display: inline-block;
+    margin-top: 12px;
+    color: var(--primary);
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  

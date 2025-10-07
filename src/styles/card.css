@@ -1,0 +1,115 @@
+.card {
+    aspect-ratio: 9/13;
+    background-color: var(--primary);
+    border: 1px solid var(--primary-alt);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2px;
+    font-size: 2em;
+    cursor: pointer;
+    position: relative;
+    transition: all 260ms ease-in-out;
+    color: var(--contrast);
+    /* background-image: url("../assets/capitain.jpg"); */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transform-style: preserve-3d;
+    transform: rotateY(180deg);
+  }
+  
+  .card::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    background-color: var(--secondary);
+    transition: all 190ms ease-in-out;
+  }
+  
+  .card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  }
+  
+  .animate__rotate {
+    transform: rotateY(0);
+  }
+  
+  .card.animate__rotate:before {
+    opacity: 0;
+  }
+  
+  .card.animate__rotate:hover {
+    box-shadow: 0 0 0 0 var(--secondary);
+  }
+  
+  .card.animate__rotate > span {
+    opacity: 0;
+  }
+  /* make images fit nicely */
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    backface-visibility: hidden;
+    border-radius: 2px;
+  }
+  
+  /* subtle lift and crisp focus */
+  .card {
+    outline: none;
+  }
+  .card:hover {
+    box-shadow: 0 8px 20px rgba(0,0,0,.18);
+  }
+  .card:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 2px;
+  }
+  
+  /* Matched look */
+  .card.is-matched {
+    border-color: #1f8a3d;
+    box-shadow: 0 8px 18px rgba(31,138,61,.25);
+  }
+  .card.is-matched::before {
+    background: rgba(31, 138, 61, 0.12);
+  }
+  
+  /* Block clicks feel when resolving a pair */
+  .card_container.is-busy {
+    cursor: progress;
+  }
+  .card_container.is-busy .card {
+    pointer-events: none; /* prevent extra taps while timeout */
+  }
+  /* Make the front of the card clean and consistent */
+.card {
+    background: #fff;                 /* white sticker background */
+    border-radius: 10px;              /* softer corners */
+    overflow: hidden;                 /* clip image padding/shadow */
+  }
+  
+  /* Image presentation */
+  .card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* fills the card; crops a bit if needed */
+    border-radius: inherit;
+    
+  }
+  
+  
+  /* When matched, give a subtle success halo */
+  .card.is-matched {
+    border-color: #2aa354;
+    box-shadow: 0 10px 24px rgba(42,163,84,.25);
+  }
+  .card.is-matched::before { background: rgba(42,163,84,.10); }
+  
+  /* Optional: if you prefer full-bleed art, swap contain->cover and remove padding */
+  
+  
